@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bald Monkey Hairmakers | Your Style. Your Confidence.</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+
+<body>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to Bald Monkey Hairmakers</h1>
+      <p>Your Style. Your Confidence.</p>
+      <div class="btn-group">
+        <a href="#services" class="btn btn-primary">View Services</a>
+        <a href="#booking" class="btn btn-secondary">Book Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        At Bald Monkey Hairmakers, we believe that a great haircut is more than just a service—it's an experience.
+        Our expert stylists blend modern techniques with a classic touch to ensure you leave feeling your absolute best.
+        Whether you're looking for a sharp transformation or a subtle refresh, we are here to define your unique style.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Classic Haircut & Styling</h3>
+          <p>Precision cuts for every style, tailored to your facial structure and hair type.</p>
+        </div>
+        <div class="service-card">
+          <h3>Blow Dry & Finish</h3>
+          <p>A smooth, polished look that lasts, perfect for any occasion.</p>
+        </div>
+        <div class="service-card">
+          <h3>Colouring & Highlights</h3>
+          <p>Custom colour services to brighten your look and express your personality.</p>
+        </div>
+        <div class="service-card">
+          <h3>Hair Treatments</h3>
+          <p>Nourishing hair care to restore health and shine to your locks.</p>
+        </div>
+        <div class="service-card">
+          <h3>Special Styling</h3>
+          <p>Elegant styles for events, photoshoots, and special occasions.</p>
+        </div>
+        <div class="service-card">
+          <h3>Kids Haircuts</h3>
+          <p>Gentle and stylish cuts for our younger clients in a friendly atmosphere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Preview -->
+  <section class="gallery">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 4rem;">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80"
+            alt="Hairstyle 1" id="gallery_img_1">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80"
+            alt="Hairstyle 2" id="gallery_img_2">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80"
+            alt="Hairstyle 3" id="gallery_img_3">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&w=600&q=80"
+            alt="Salon Interior" id="gallery_img_4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 4rem;">Book Appointment</h2>
+      <div class="booking-form">
+        <form id="appointmentForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" required placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" required placeholder="Your phone number">
+          </div>
+          <div class="form-group">
+            <label for="service">Service</label>
+            <select id="service" required>
+              <option value="">Select a service</option>
+              <option value="haircut">Classic Haircut & Styling</option>
+              <option value="blowdry">Blow Dry & Finish</option>
+              <option value="colouring">Colouring & Highlights</option>
+              <option value="treatment">Hair Treatments</option>
+              <option value="special">Special Styling</option>
+              <option value="kids">Kids Haircuts</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Preferred Date & Time</label>
+            <input type="datetime-local" id="date" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; border: none; margin-top: 1rem;">Confirm
+            Booking</button>
+          <div style="text-align: center; margin-top: 1.5rem;">
+            <a href="https://wa.me/yournumber" class="btn"
+              style="background-color: #25D366; color: white; display: inline-flex; align-items: center; gap: 0.5rem;">
+              Book via WhatsApp
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Contact Us</h2>
+          <p style="margin-bottom: 1.5rem;">We'd love to hear from you. Visit us or reach out via phone or email.</p>
+          <p><strong>Address:</strong> 123 Salon Street, Style City, SC 45678</p>
+          <p><strong>Phone:</strong> +1 (234) 567-890</p>
+          <p><strong>Email:</strong> hello@baldmonkey.com</p>
+          <div style="margin-top: 2rem;">
+            <h3>Opening Hours</h3>
+            <p>Mon - Fri: 9am - 7pm</p>
+            <p>Sat: 10am - 6pm</p>
+            <p>Sun: Closed</p>
+          </div>
+          <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.4194155!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1634567890123!5m2!1sen!2sus"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding: 2rem 0; text-align: center; background: var(--white); border-top: 1px solid var(--accent);">
+    <p>&copy; 2026 Bald Monkey Hairmakers. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
